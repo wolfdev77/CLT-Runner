@@ -1,2 +1,3 @@
 instance_destroy();
 audio_play_sound(snd_pickup, 1, false);
+global.pontuacao++;
