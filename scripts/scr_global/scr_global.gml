@@ -1,4 +1,5 @@
 global.pontuacao = 0;
+global.velocidade = 1;
 
 global.font_numeros = font_add_sprite_ext( //inicializar uma fonte personalizada por sprite
     spr_font_hud, //o sprite

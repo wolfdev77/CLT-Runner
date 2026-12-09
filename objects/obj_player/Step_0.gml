@@ -11,3 +11,9 @@ if keyboard_check_pressed(vk_left) {
 	x = 26;
 	y = 256;
 }
+
+//Animação
+if image_speed >= 3
+{
+	image_speed = 3;	
+}

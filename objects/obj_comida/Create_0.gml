@@ -10,6 +10,3 @@ else
 {
 	image_xscale = -1;	
 }
-
-
-vspeed = 1;

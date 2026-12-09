@@ -6,7 +6,7 @@ if (collision_rectangle(pos_x - 1, -124, pos_x + 1, -4, obj_clt, false, true) ==
 	//debug
 
     instance_create_layer(pos_x, -64, "Comidas", obj_comida);
-    alarm[1] = random_range(2, 4) * 60;
+    alarm[1] = random_range(1, 2) * 60;
 }
 else
 {

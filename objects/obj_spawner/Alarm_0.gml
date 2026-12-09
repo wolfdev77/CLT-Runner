@@ -15,7 +15,7 @@ if (collision_rectangle(pos_x - 1, -124, pos_x + 1, -4, obj_comida, false, true)
 	//debug
 
     instance_create_layer(pos_x, -64, "Inimigos", obj_clt);
-    alarm[0] = random_range(4, 8) * 60;
+    alarm[0] = random_range(3, 7) * 60;
 }
 else
 {
