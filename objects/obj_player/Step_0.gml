@@ -17,3 +17,24 @@ if image_speed >= 3
 {
 	image_speed = 3;	
 }
+
+//Morte
+if global.vida <= 0 && !morrendo {
+	morrendo = true;
+	sprite_index = spr_player_death;
+    image_index = 0;
+    image_speed = 1;
+	audio_pause_sound(snd_musica);
+	audio_play_sound(snd_death, 1, false);
+	global.velocidade = 0;
+	alarm[2] = 60 * 3;
+	
+}
+
+if morrendo {
+	if (image_index >= image_number - 1)
+	{
+		image_index = image_number - 1;
+		image_speed = 0;	
+	}
+}
