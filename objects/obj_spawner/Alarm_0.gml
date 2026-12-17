@@ -1,3 +1,5 @@
+
+
 var pos_x = choose(28, 152); //variável temporária que guarda a posição inicial
 
 if (collision_rectangle(pos_x - 1, -124, pos_x + 1, -4, obj_comida, false, true) == noone)

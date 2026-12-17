@@ -1,3 +1,4 @@
+
 //Dificuldade
 var camada = layer_get_id("Background");
 layer_vspeed(camada, global.velocidade-0.3);

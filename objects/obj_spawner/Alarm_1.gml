@@ -1,3 +1,4 @@
+
 var pos_x = choose(26, 154);
 
 if (collision_rectangle(pos_x - 1, -124, pos_x + 1, -4, obj_clt, false, true) == noone)
