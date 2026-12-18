@@ -1,1 +1,2 @@
 visivel = false;
+pausado = false;
